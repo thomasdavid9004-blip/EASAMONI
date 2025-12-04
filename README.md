@@ -1,0 +1,2 @@
+# EASAMONI
+Intelligent 😉 
